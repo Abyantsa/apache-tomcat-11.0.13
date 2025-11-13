@@ -1,0 +1,47 @@
+06-Nov-2025 13:45:54.000 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.13
+06-Nov-2025 13:45:54.009 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Oct 10 2025 13:57:31 UTC
+06-Nov-2025 13:45:54.016 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.13.0
+06-Nov-2025 13:45:54.016 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Nov-2025 13:45:54.016 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Nov-2025 13:45:54.018 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Nov-2025 13:45:54.018 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-21
+06-Nov-2025 13:45:54.018 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.2+13-LTS-58
+06-Nov-2025 13:45:54.018 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Nov-2025 13:45:54.020 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Abyan\tomcat\apache-tomcat-11.0.13
+06-Nov-2025 13:45:54.020 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Abyan\tomcat\apache-tomcat-11.0.13
+06-Nov-2025 13:45:54.027 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Abyan\tomcat\apache-tomcat-11.0.13\conf\logging.properties
+06-Nov-2025 13:45:54.027 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Nov-2025 13:45:54.027 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Nov-2025 13:45:54.027 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Nov-2025 13:45:54.027 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+06-Nov-2025 13:45:54.027 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Nov-2025 13:45:54.027 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Nov-2025 13:45:54.027 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Nov-2025 13:45:54.027 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Nov-2025 13:45:54.027 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --enable-native-access=ALL-UNNAMED
+06-Nov-2025 13:45:54.027 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Abyan\tomcat\apache-tomcat-11.0.13
+06-Nov-2025 13:45:54.027 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Abyan\tomcat\apache-tomcat-11.0.13
+06-Nov-2025 13:45:54.033 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Abyan\tomcat\apache-tomcat-11.0.13\temp
+06-Nov-2025 13:45:54.040 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-21\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\abyan\AppData\Local\Programs\Python\Python311\python.exe\Scripts;C:\Program Files\Git\cmd;C:\Windows\System32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Java\jdk-21\bin;C:\Users\abyan\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\abyan\AppData\Local\Programs\Python\Python311\;C:\Users\abyan\AppData\Local\Programs\Python\Launcher\;C:\Ruby34-x64\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\abyan\AppData\Local\Microsoft\WindowsApps;C:\Users\abyan\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\abyan\AppData\Roaming\npm;C:\Users\abyan\AppData\Roaming\Composer\vendor\bin;C:\Users\abyan\AppData\Local\Programs\Python\Python311\python.exe\Scripts;C:\Users\abyan\AppData\Local\Programs\Python\Python313\python.exe\Scripts;C:\Program Files\Git\cmd;C:\Program Files\Git\bin;C:\Windows\System32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;;.]
+06-Nov-2025 13:45:54.350 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Nov-2025 13:45:54.383 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [593] milliseconds
+06-Nov-2025 13:45:54.455 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Nov-2025 13:45:54.455 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.13]
+06-Nov-2025 13:45:54.466 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Abyan\tomcat\apache-tomcat-11.0.13\webapps\docs]
+06-Nov-2025 13:45:54.850 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Abyan\tomcat\apache-tomcat-11.0.13\webapps\docs] has finished in [383] ms
+06-Nov-2025 13:45:54.851 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Abyan\tomcat\apache-tomcat-11.0.13\webapps\examples]
+06-Nov-2025 13:45:56.399 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Abyan\tomcat\apache-tomcat-11.0.13\webapps\examples] has finished in [1,548] ms
+06-Nov-2025 13:45:56.399 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Abyan\tomcat\apache-tomcat-11.0.13\webapps\host-manager]
+06-Nov-2025 13:45:56.445 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Abyan\tomcat\apache-tomcat-11.0.13\webapps\host-manager] has finished in [46] ms
+06-Nov-2025 13:45:56.445 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Abyan\tomcat\apache-tomcat-11.0.13\webapps\latihan_jsp1]
+06-Nov-2025 13:45:57.718 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Nov-2025 13:45:57.726 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Abyan\tomcat\apache-tomcat-11.0.13\webapps\latihan_jsp1] has finished in [1,281] ms
+06-Nov-2025 13:45:57.726 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Abyan\tomcat\apache-tomcat-11.0.13\webapps\manager]
+06-Nov-2025 13:45:57.774 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Abyan\tomcat\apache-tomcat-11.0.13\webapps\manager] has finished in [48] ms
+06-Nov-2025 13:45:57.774 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Abyan\tomcat\apache-tomcat-11.0.13\webapps\ROOT]
+06-Nov-2025 13:45:57.816 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Abyan\tomcat\apache-tomcat-11.0.13\webapps\ROOT] has finished in [41] ms
+06-Nov-2025 13:45:57.824 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Nov-2025 13:45:57.857 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [3462] milliseconds
+06-Nov-2025 14:05:50.354 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Abyan\tomcat\apache-tomcat-11.0.13\webapps\latihanjsp]
+06-Nov-2025 14:05:50.472 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Abyan\tomcat\apache-tomcat-11.0.13\webapps\latihanjsp] has finished in [118] ms
+06-Nov-2025 14:10:41.607 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/latihanjsp]
